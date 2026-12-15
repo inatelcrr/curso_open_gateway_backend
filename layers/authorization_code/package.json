@@ -1,0 +1,6 @@
+{
+  "name": "authorizationcodetransactionlayer",
+  "version": "1.0.0",
+  "main": "auth-code-transaction.js",
+  "types": "auth-code-transaction.d.ts"
+}

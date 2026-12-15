@@ -1,0 +1,6 @@
+{
+  "name": "opengatewaylayer",
+  "version": "1.0.0",
+  "main": "open-gateway.js",
+  "types": "open-gateway.d.ts"
+}

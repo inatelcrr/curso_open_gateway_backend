@@ -1,0 +1,6 @@
+{
+  "name": "userphoneinfolayer",
+  "version": "1.0.0",
+  "main": "user-phone-info.js",
+  "types": "user-phone-info.d.ts"
+}
