@@ -1,6 +1,6 @@
 # Open Gateway xGMobile Backend
 
-🇺🇸 [Read in English](README.md)
+🇺🇸 [Read in English](README.en.md)
 
 Backend em AWS CDK (TypeScript) do app mobile de demonstração do **Open Gateway** (CAMARA). Ele oferece login sem senha com triggers de autenticação customizada do Amazon Cognito (Number Verification, SIM Swap, Device Swap), o fluxo OAuth authorization code com o Open Gateway, informações e cadastro do telefone do usuário (KYC Match) e uma API simulada de carona compartilhada.
 
