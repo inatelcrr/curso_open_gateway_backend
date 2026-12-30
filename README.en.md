@@ -2,7 +2,7 @@
 
 🇧🇷 [Leia em português](README.md)
 
-AWS CDK (TypeScript) backend for the **Open Gateway** (CAMARA) demo mobile app. It provides passwordless sign-in with Amazon Cognito custom auth triggers (Number Verification, SIM Swap, Device Swap), the OAuth authorization code flow against Open Gateway, user phone info and registration (KYC Match), and a simulated ride-sharing API.
+This project was created during an Open Gateway training course, which you can learn more about via the links below. The project itself is a backend built using AWS CDK (TypeScript) for the **Open Gateway** (CAMARA) demonstration mobile app. It features passwordless login via custom Amazon Cognito authentication triggers (Number Verification, SIM Swap, and Device Swap), an OAuth authorization code flow integrated with Open Gateway, user phone information and registration (KYC Match), and a simulated ride-sharing API.
 
 · Developed by xGMobile - EMBRAPII Inatel Competence Center in 5G and 6G Networks.
 
@@ -10,6 +10,10 @@ AWS CDK (TypeScript) backend for the **Open Gateway** (CAMARA) demo mobile app. 
 - [Training in Open Gateway - Android](https://online.inatel.br/curso/capacitacao-em-open-gateway-android/)
 - [Training in Open Gateway - iOS](https://online.inatel.br/curso/capacitacao-em-open-gateway-ios/)
 
+Applications for mobile devices are found in the following repositories:
+- [Android application](https://github.com/inatelcrr/curso_open_gateway_android)
+- [iOS application](https://github.com/inatelcrr/curso_open_gateway_ios)
+  
 Tags: Open Gateway, AWS, AWS Cloud Development Kit, AWS Lambda, TypeScript
 
 ## Requirements
