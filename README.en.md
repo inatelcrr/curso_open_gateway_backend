@@ -10,7 +10,7 @@ This project was created during an Open Gateway training course, which you can l
 - [Training in Open Gateway - Android](https://online.inatel.br/curso/capacitacao-em-open-gateway-android/)
 - [Training in Open Gateway - iOS](https://online.inatel.br/curso/capacitacao-em-open-gateway-ios/)
 
-The project regarding the applications for mobile devices are found in the following repositories:
+The mobile application projects can be found in the following repositories:
 - [Android application](https://github.com/inatelcrr/curso_open_gateway_android)
 - [iOS application](https://github.com/inatelcrr/curso_open_gateway_ios)
   
